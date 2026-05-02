@@ -1,0 +1,180 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/app/_not-found/page-e42f2fe2b7acb70b.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/css/74048ffb438e19c7.css",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/app/layout-18ff714b95c05f0d.js"
+    ],
+    "/tools/color-palette-extractor/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/color-palette-extractor/page-bcfa7c44c682c9d2.js"
+    ],
+    "/tools/box-shadow-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/box-shadow-generator/page-f6f9a6355aa80a90.js"
+    ],
+    "/tools/color-blindness-simulator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/app/tools/color-blindness-simulator/page-9749f8e650fd6d62.js"
+    ],
+    "/tools/color-blend/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/color-blend/page-7f3d36cf4f7c0101.js"
+    ],
+    "/tools/gradient-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/gradient-generator/page-1a0225ec9083008b.js"
+    ],
+    "/tools/color-scheme-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/color-scheme-generator/page-83629a5294166a4e.js"
+    ],
+    "/tools/color-picker/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/color-picker/page-c11ee65564983b36.js"
+    ],
+    "/tools/contrast-checker/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/contrast-checker/page-22c36a54508a3e1b.js"
+    ],
+    "/tools/image-color-picker/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/image-color-picker/page-14e00b8863b8a207.js"
+    ],
+    "/tools/palette-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/palette-generator/page-7c6057f16600864a.js"
+    ],
+    "/tools/opacity-previewer/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/opacity-previewer/page-c143f02674ce6961.js"
+    ],
+    "/tools/random-color-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/random-color-generator/page-bc72f044a7910fb4.js"
+    ],
+    "/tools/rgb-to-hsl/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/rgb-to-hsl/page-e0c5b565b9d3e69a.js"
+    ],
+    "/tools/text-color-preview/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/text-color-preview/page-0af5cc9787ed6a95.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/app/page-7f27c612bb17a484.js"
+    ],
+    "/tools/tailwind-shade-generator/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/tailwind-shade-generator/page-9576881550b02632.js"
+    ],
+    "/tools/hex-to-hsl/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/hex-to-hsl/page-b694465cbb21ae58.js"
+    ],
+    "/tools/hex-to-rgb/page": [
+      "static/chunks/webpack-cb86a99cd2f791d1.js",
+      "static/chunks/fd9d1056-2245c12966832080.js",
+      "static/chunks/23-517a4318048ee2c1.js",
+      "static/chunks/main-app-d785c6e938c49584.js",
+      "static/chunks/48-f707fc49aa21525d.js",
+      "static/chunks/831-7ff12610593e3515.js",
+      "static/chunks/app/tools/hex-to-rgb/page-8e7dbe794b2cbf38.js"
+    ]
+  }
+}

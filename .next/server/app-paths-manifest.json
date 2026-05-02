@@ -1,0 +1,23 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/tools/color-palette-extractor/page": "app/tools/color-palette-extractor/page.js",
+  "/tools/box-shadow-generator/page": "app/tools/box-shadow-generator/page.js",
+  "/tools/color-blindness-simulator/page": "app/tools/color-blindness-simulator/page.js",
+  "/tools/color-blend/page": "app/tools/color-blend/page.js",
+  "/tools/gradient-generator/page": "app/tools/gradient-generator/page.js",
+  "/tools/color-scheme-generator/page": "app/tools/color-scheme-generator/page.js",
+  "/tools/color-picker/page": "app/tools/color-picker/page.js",
+  "/tools/contrast-checker/page": "app/tools/contrast-checker/page.js",
+  "/tools/image-color-picker/page": "app/tools/image-color-picker/page.js",
+  "/tools/palette-generator/page": "app/tools/palette-generator/page.js",
+  "/tools/opacity-previewer/page": "app/tools/opacity-previewer/page.js",
+  "/tools/random-color-generator/page": "app/tools/random-color-generator/page.js",
+  "/tools/rgb-to-hsl/page": "app/tools/rgb-to-hsl/page.js",
+  "/tools/text-color-preview/page": "app/tools/text-color-preview/page.js",
+  "/page": "app/page.js",
+  "/tools/tailwind-shade-generator/page": "app/tools/tailwind-shade-generator/page.js",
+  "/tools/hex-to-hsl/page": "app/tools/hex-to-hsl/page.js",
+  "/tools/hex-to-rgb/page": "app/tools/hex-to-rgb/page.js"
+}
